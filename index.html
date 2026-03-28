@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin Li | Portfolio</title>
+    <meta name="description" content="Portfolio of Kevin Li - Developer & Creator">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="blur-blob blob-1"></div>
+    <div class="blur-blob blob-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">KL.</a>
+            <button class="hamburger" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <span class="eyebrow">Hello, I'm Kevin</span>
+                <h1 class="headline">Building digital <br><span class="gradient-text">experiences</span> that matter.
+                </h1>
+                <p class="subheadline">I craft accessible, pixel-perfect, and performant web experiences.</p>
+                <div class="cta-group">
+                    <a href="#work" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>I'm a passionate developer with a knack for creating elegant solutions to complex problems. I
+                            specialize in building high-quality websites and applications with a focus on details and
+                            user experience.</p>
+                        <p>When I'm not coding, you can find me exploring new technologies, contributing to open source,
+                            or designing interfaces.</p>
+                    </div>
+                    <!-- Placeholder for image or stats -->
+                    <div class="about-visual">
+                        <div class="stat-card">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="section">
+            <div class="container">
+                <h2 class="section-title">Selected Work</h2>
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Project Alpha</h3>
+                            <p class="project-desc">A responsive e-commerce dashboard built with React and D3.js for
+                                data visualization.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>D3.js</span>
+                                <span>Node.js</span>
+                            </div>
+                            <a href="#" class="project-link">View Project &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Neon App</h3>
+                            <p class="project-desc">A collaborative task management tool featuring real-time updates and
+                                dark mode.</p>
+                            <div class="project-tags">
+                                <span>TypeScript</span>
+                                <span>Firebase</span>
+                                <span>Tailwind</span>
+                            </div>
+                            <a href="#" class="project-link">View Project &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Portfolio v1</h3>
+                            <p class="project-desc">My previous portfolio site showcasing my early work and design
+                                evolution.</p>
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>SCSS</span>
+                                <span>JS</span>
+                            </div>
+                            <a href="#" class="project-link">View Project &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section footer-section">
+            <div class="container contact-container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="contact-text">I'm currently open to new opportunities. Whether you have a question or just
+                    want to say hi, I'll try my best to get back to you!</p>
+                <a href="mailto:hello@example.com" class="btn btn-primary">Say Hello</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2024 Kevin Li. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
